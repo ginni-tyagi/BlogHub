@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogHub | Modern Blog Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-blog"></i>
+            BlogHub
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Discover Stories That Inspire</h1>
+
+        <p>
+            Explore blogs on Technology, AI, Programming,
+            Travel, Lifestyle and much more.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search blogs...">
+            <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section class="categories">
+<h2>Browse Categories</h2>
+<div class="category-buttons">
+
+<button class="active" data-category="All">All</button>
+
+<button data-category="Technology">Technology</button>
+
+<button data-category="Programming">Programming</button>
+
+<button data-category="AI">AI</button>
+
+<button data-category="Travel">Travel</button>
+
+<button data-category="Lifestyle">Lifestyle</button>
+
+<button data-category="Food">Food</button>
+
+</div>
+</section>
+
+<section class="blogs" id="blogs">
+<h2>Latest Blogs</h2>
+<div class="blog-container" id="blogContainer"></div>
+<button id="loadMoreBtn">Load More</button>
+</section>
+
+<section class="about" id="about">
+    <div class="about-content">
+        <h2>About BlogHub</h2>
+        <p>
+            BlogHub is a modern blogging platform where readers can explore articles on
+            Technology, Programming, Artificial Intelligence, Travel, Lifestyle, Food,
+            and more. Our mission is to share knowledge, inspire creativity, and help
+            people learn something new every day.
+        </p>
+        <button class="about-btn" id="exploreBtn">
+           Explore More
+        </button>
+    </div>
+</section>
+
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Stay updated with our latest blogs and articles.</p>
+    <div class="newsletter-box">
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email">
+
+        <button id="subscribeBtn">
+            Subscribe
+        </button>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="email"
+            id="contactEmail"
+            placeholder="Your Email"
+            required>
+
+        <textarea
+            id="message"
+            rows="6"
+            placeholder="Write your message..."
+            required></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+    </form>
+</section>
+
+<button id="topBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<footer>
+    <div class="footer-content">
+        <h2>BlogHub</h2>
+        <p>Read • Learn • Inspire</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="copyright">
+            © 2026 BlogHub. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
